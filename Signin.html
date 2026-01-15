@@ -10,33 +10,32 @@
 </head>
 
 <body>
-    <div><div data-us-project="zZu3W7zLxauKA5Qr1D5u" style="width:2560px; height: 900px"></div><script type="text/javascript">!function(){if(!window.UnicornStudio){window.UnicornStudio={isInitialized:!1};var i=document.createElement("script");i.src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v2.0.0/dist/unicornStudio.umd.js",i.onload=function(){window.UnicornStudio.isInitialized||(UnicornStudio.init(),window.UnicornStudio.isInitialized=!0)},(document.head || document.body).appendChild(i)}}();</script></div>
     <div class="container">
         <div class="inner-box">
             <h1> Create Account </h1>
             <div class="content">
                 <!-- HTML me <label> tag form ke input field ka naam batane ke liye use hota hai aur label par click karne se input focus ho jata hai, jisse usability aur accessibility dono improve hoti hain. -->
                 <label class="heading">Email Address</label>
-                <input type="text" placeholder="Enter your email">
+                <input type="text" id="em" placeholder="Enter your email">
                 <p class="warrnig">Invalid email</p>
                 <div class="name-row">
                     <div class="field">
                         <label class="heading">Full name</label>
-                        <input type="text" placeholder="Name">
+                        <input type="text"  id="un"   placeholder="Name">
                     </div>
 
                     <div class="field">
                         <label class="heading">Last name</label>
-                        <input type="text" placeholder="Name">
+                        <input type="text" id="uln"  placeholder="Name">
                     </div>
                 </div>
             </div>
             <div class="content">
                 <label class="heading">Create password</label>
-                <input type="text" placeholder="password">
+                <input type="text" id="pw1" placeholder="password">
                 <p class="warrnig">Use abc,1233,@##</p>
                 <label class="heading">Confirm password</label>
-                <input type="text" placeholder=" confirm password">
+                <input type="text" id="pw2" placeholder=" confirm password">
                 <p class="warrnig">Enter correct password !</p>
 
               <div class="checkbox-box">
@@ -54,8 +53,10 @@
    Send news, surveys, and offers from Epic Games 
   </label>
 </div>
-                <button>Continue</button>
-                <p class="text">Already have an account?Sign in </p>
+                <button onclick="createAccount()">Continue </button>
+                <p class="text">Already have an account?Sign in 
+                <a href="login.html">Login</a>
+                </p>
             </div>
 
 
