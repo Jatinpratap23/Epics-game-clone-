@@ -1,90 +1,84 @@
 body {
-
     min-height: 100vh;
-
-    display: flex;
-    justify-content: center;
-    background-color: black;
+    margin: 0;
+    background: transparent;
 }
 
+
+/* MAIN CARD */
 .container {
-    border: 2px solid rgba(255, 255, 255, 0.08);
-    background-color: #1c1e23;
-    border-radius: 16px;
-   
-    color: #b5b5b5;
-    display: flex;
-    justify-content: center;
-    margin-top: 38px;
-   max-width: 380px;
-  width: 100%;
-    border-radius: 16px;
-    height: fit-content;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 
+    width: 380px;
+    max-width: 90vw;
+
+    background: rgba(30, 30, 60, 0.38);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    z-index: 5;  /* above unicorn */
 }
 
+
+/* INNER CONTENT */
 .inner-box {
     display: flex;
     flex-direction: column;
-    justify-content: center;
- padding: 48px;
-
+    padding: 48px;
 }
 
+/* HEADING */
 h1 {
-    color: #fff;
+    color: #ffffff;
     font-size: 24px;
-    display: flex;
-    justify-content: flex-start;
-    font-style: inherit;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-
 }
 
+/* FORM CONTENT */
 .content {
-    
     display: flex;
     flex-direction: column;
 }
 
+/* LABEL */
 .heading {
     font-size: 14px;
-    font-weight: 400px;
     padding-bottom: 6px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Gill Sans', Calibri, sans-serif;
 }
 
+/* WARNING TEXT */
 .warrnig {
     color: red;
-    margin-top: unset;
     font-size: 10px;
-    font-weight: 200px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     font-style: italic;
 }
 
-button {
-    font-size: 15px;
-    font-weight: 400px;
-    color: rgb(16, 16, 20);
-    background-color: rgb(112, 112, 116);
-    margin-top: 10px;
-    border-radius: 8px;
-    padding: 13px 20px 12px;
-    width: 100%;
-    border: 1px solid #2a2a2e;
-}
-
+/* INPUT FIELDS (TRANSPARENT) */
 input {
     border-radius: 10px;
     padding: 13px 20px 12px;
-    background-color: #1c1c1f;
-    color: #b5b5b5;
-    border: 1px solid #2a2a2e;
 
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(8px);
 
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    outline: none;
 }
 
+/* INPUT FOCUS */
+input:focus {
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* NAME ROW */
 .name-row {
     display: flex;
     gap: 16px;
@@ -96,25 +90,64 @@ input {
     flex-direction: column;
     flex: 1;
 }
+
 .field input {
-  width: 100%;
-  box-sizing: border-box;  /* safe padding handling */
+    width: 100%;
+    box-sizing: border-box;
 }
 
+/* BUTTON (TRANSPARENT) */
+button {
+    margin-top: 14px;
+    width: 100%;
+    padding: 13px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+
+    color: #ffffff;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* TEXT BELOW BUTTON */
 .text {
-    justify-content: center;
     display: flex;
+    justify-content: center;
     font-size: 12px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-weight: 200;
 }
-.checkbox-box{
-display: flex;
+
+/* CHECKBOX AREA */
+.checkbox-box {
+    display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     font-size: 12px;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-weight: 200;
+    gap: 6px;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;   /* VERY IMPORTANT */
+    background: black;
+}
 
-
+[data-us-project] {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    max-width: 100vw !important;
+    max-height: 100vh !important;
+    overflow: hidden !important;
+    z-index: 0;
 }
